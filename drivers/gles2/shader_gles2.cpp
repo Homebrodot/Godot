@@ -189,6 +189,10 @@ ShaderGLES2::Version *ShaderGLES2::get_current_version() {
 	strings.push_back("#define ANDROID_ENABLED\n");
 #endif
 
+#ifdef VITA_ENABLED
+	strings.push_back("#define VITA_ENABLED\n");
+#endif
+
 	for (int i = 0; i < custom_defines.size(); i++) {
 		strings.push_back(custom_defines[i].get_data());
 		strings.push_back("\n");
