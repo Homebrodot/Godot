@@ -293,7 +293,9 @@ void light_compute(
 		specular_brdf_NL = blinn;
 #endif
 
+#ifndef VITA_ENABLED
 		SRGB_APPROX(specular_brdf_NL)
+#endif
 		specular_interp += specular_brdf_NL * light_color * attenuation;
 	}
 }
